@@ -40,7 +40,7 @@ Gosto de criar interfaces, sistemas simples e aprender na prática.
 - Estruturas condicionais e loops
 
 🔗 Link do projeto:  
-[👉 Clique aqui para acessar](SEU_LINK_DO_REPOSITORIO)
+[👉 Clique aqui para acessar](https://github.com/Magalha0202/cadastro-nomes-python.git)
 
 ---
 
