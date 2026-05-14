@@ -19,9 +19,28 @@ Gosto de criar interfaces, sistemas simples e aprender na prática.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
 
+---
+
 ## 📌 Projetos em destaque  
 
-🔹 Sistemas com Python 
+### 🔹 Sistema de Cadastro de Nomes  
+📋 Projeto desenvolvido em Python para cadastrar, listar e remover nomes diretamente pelo terminal.  
+
+✨ Funcionalidades:
+- Cadastro de nomes
+- Remoção de nomes
+- Listagem em ordem alfabética
+- Salvamento automático em arquivo `.txt`
+- Verificação de nomes duplicados
+- Tratamento de erros
+
+🛠️ Tecnologias utilizadas:
+- Python
+- Manipulação de arquivos
+- Estruturas condicionais e loops
+
+🔗 Link do projeto:  
+[👉 Clique aqui para acessar](SEU_LINK_DO_REPOSITORIO)
 
 ---
 
