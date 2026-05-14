@@ -4,8 +4,6 @@
 
 ### 💻 Estudante de ADS | 🚀 Desenvolvedor em evolução
 
-📚 Atualmente focado em **HTML, CSS e Python**
-
 </div>
 
 ---
